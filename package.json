@@ -1,0 +1,49 @@
+{
+  "name": "bb-plugin-starred-models",
+  "version": "0.1.0",
+  "type": "module",
+  "keywords": [
+    "bb-plugin",
+    "model-picker",
+    "shortcuts",
+    "provider-switching"
+  ],
+  "engines": {
+    "bb": ">=0.52",
+    "bbPluginSdk": ">=0.6.255"
+  },
+  "bb": {
+    "name": "Starred Models",
+    "description": "Star models across providers and pick one from a single list the next time you open the model menu.",
+    "branding": {
+      "icon": "Star"
+    },
+    "server": "./server.ts",
+    "app": "./app.tsx"
+  },
+  "bbMarketplace": {
+    "category": "agents-and-providers",
+    "screenshots": [
+      "./screenshots/favorites.png",
+      "./screenshots/star-models.png",
+      "./screenshots/search.png"
+    ]
+  },
+  "devDependencies": {
+    "@get-bb/plugin-sdk": "0.6.255",
+    "typescript": "^5.7.0",
+    "jsdom": "^26",
+    "react": "^19",
+    "react-dom": "^19"
+  },
+  "files": [
+    "dist/",
+    "PLUGIN_OVERVIEW.md",
+    "screenshots/*.png",
+    "app.tsx",
+    "server.ts",
+    "picker.ts",
+    "tsconfig.json",
+    "test.mjs"
+  ]
+}
