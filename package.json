@@ -1,20 +1,23 @@
 {
   "name": "bb-plugin-starred-models",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "type": "module",
   "keywords": [
     "bb-plugin",
+    "favorite",
+    "favorites",
     "model-picker",
-    "shortcuts",
-    "provider-switching"
+    "model-selection",
+    "provider-switching",
+    "shortcuts"
   ],
   "engines": {
     "bb": ">=0.52",
     "bbPluginSdk": ">=0.6.255"
   },
   "bb": {
-    "name": "Starred Models",
-    "description": "Star models across providers and pick one from a single list the next time you open the model menu.",
+    "name": "Starred Models — Model Favorites",
+    "description": "Keep your favorite models from every provider in one list. The model picker opens on Favorites, the first tab.",
     "branding": {
       "icon": "Star"
     },

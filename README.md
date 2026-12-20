@@ -1,6 +1,8 @@
-# Starred Models
+# Starred Models — Model Favorites
 
-Keep favorite models from several providers in one BB picker. Click ☆ next to a model to save it. Click ★ at the left of the provider row to open the common list. Open any provider tab to browse its models. The picker opens on favorites when saved models are available.
+Favorites is the first tab (★) in the BB model picker. It brings your favorite models from all available providers into one list.
+
+Click ☆ beside a model to save it without switching models. Open another provider tab to add more. Click ★ at the left of the provider row to see the shared list. The picker opens on Favorites when saved models are available. Click a model to select it or the star beside it to remove it.
 
 ![Starred models from three providers](screenshots/favorites.png)
 
@@ -22,7 +24,7 @@ See [the overview](PLUGIN_OVERVIEW.md) for storage details and compatibility lim
 
 ## Избранные модели для BB 0.52
 
-Нажми ☆ справа от модели в обычном списке. Повтори для нужных провайдеров. ★ слева от первой иконки провайдера открывает общий список. При следующем открытии меню список появится сразу. Нажми на модель для выбора или на ★ справа, чтобы убрать отметку. Чтобы увидеть все модели, нажми иконку провайдера.
+Нажми ☆ справа от модели в обычном списке. Повтори для нужных провайдеров. Первая вкладка ★ объединяет избранные модели всех доступных провайдеров. Если в ней есть модели, меню откроется на этой вкладке. Нажми на модель для выбора или на ★ справа, чтобы убрать отметку. Чтобы увидеть все модели, нажми иконку провайдера.
 
 Выбор другой системы идёт через штатную кнопку провайдера и обработчик выбора BB. В уже начатом треде BB может предложить переход в новый тред. Модели отсутствующих в данном меню провайдеров скрыты.
 
